@@ -16,7 +16,7 @@ I like building software and finding things I can automate. I study Software Eng
 <p>A finance assistant for Brazilian microentrepreneurs to record income and expenses, track their annual revenue limit and ask questions about their obligations.</p>
 <p>I used Gemini to turn photos, voice notes and texts into draft entries and built the chat that draws on financial records and public sources.</p>
 <p><a href="https://conta-comigo-tau.vercel.app"><img src="./assets/conta-comigo-landing.jpg" width="300" alt="Conta Comigo landing page"></a></p>
-<p><sub>TypeScript · Gemini · Zod</sub></p>
+<p><sub>TypeScript · Next.js · React · Supabase · Gemini · Zod · Vitest</sub></p>
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.en.md">Project notes</a></p>
 </td>
 <td width="50%" height="240" valign="top">
@@ -24,7 +24,7 @@ I like building software and finding things I can automate. I study Software Eng
 <p>A web app with two agents for strawberry growers. One answers growing questions using local weather data. The other screens photos of leaves.</p>
 <p>I developed the cultivation agent and built its two knowledge bases, one on growing strawberries and the other on diseases and leaf symptoms.</p>
 <p><a href="./assets/aquavita/validacao-local.jpg"><img src="./assets/aquavita/validacao-local.jpg" width="300" alt="AquaVita interface running locally"></a></p>
-<p><sub>Python · Flask · TensorFlow · LangChain · RAG · Gemini</sub></p>
+<p><sub>Python · Flask · TensorFlow/Keras · LangChain · RAG · Gemini · OpenCV · Grad-CAM</sub></p>
 <p><a href="https://aquavita-emf0.onrender.com">Demo</a> · <a href="./projects/aquavita.en.md">Project notes</a></p>
 </td>
 </tr>
@@ -34,7 +34,7 @@ I like building software and finding things I can automate. I study Software Eng
 <p>Readers paste a news article’s URL to see patterns in the text and passages they can check against other sources.</p>
 <p>I developed the Naive Bayes classifier the team chose for the panel and connected the interface to the API.</p>
 <p><a href="https://c1nc0.vercel.app"><img src="./assets/c1nc0-landing.jpg" width="300" alt="C1NC0 news analysis landing page"></a></p>
-<p><sub>Python · Naive Bayes · React</sub></p>
+<p><sub>Python · React · REST API · Naive Bayes · Machine Learning</sub></p>
 <p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.en.md">Project notes</a></p>
 </td>
 <td width="50%" height="240" valign="top">
@@ -42,7 +42,7 @@ I like building software and finding things I can automate. I study Software Eng
 <p>Native Android mindfulness app with a daily reflection, a ten-minute meditation timer and offline reminders.</p>
 <p>I built and tested the app on an emulator after Angélica Oliveira’s workshop at DevFest Campinas 2026, with help from coding agents.</p>
 <p><a href="https://github.com/yguioliveira/MindfulDays/tree/main/docs/screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mobile/mindfuldays-dark.png"><img src="./assets/mobile/mindfuldays-light.png" width="218" alt="MindfulDays screens: daily attitude, meditation timer and reminder settings."></picture></a></p>
-<p><sub>Kotlin · Jetpack Compose · Material 3 · MVVM</sub></p>
+<p><sub>Kotlin · Android · Jetpack Compose · Material 3 · MVVM · Coroutines · StateFlow</sub></p>
 <p><a href="https://github.com/yguioliveira/MindfulDays/releases/download/v1.0.0-demo/MindfulDays-demo.apk">Download APK</a> · <a href="./projects/mindfuldays.en.md">Project notes</a></p>
 </td>
 </tr>
@@ -64,16 +64,16 @@ I built a monitoring system for a technology and cybersecurity company’s netwo
 
 | Area | Technologies |
 | --- | --- |
-| Languages | Python · TypeScript · JavaScript · SQL · <img src="./assets/mobile/kotlin.svg" width="16" height="16" alt=""> Kotlin |
-| Backend | Node.js · Express · REST |
-| Frontend | React · Next.js · HTML · CSS |
-| Mobile | <img src="./assets/mobile/android.svg" width="16" height="16" alt=""> Android · <img src="./assets/mobile/compose.svg" width="16" height="16" alt=""> Jetpack Compose |
-| AI & machine learning | Gemini · RAG · embeddings |
-| Databases | MySQL · Oracle · SQLite |
-| Automation & integrations | n8n · Telegram |
-| Testing | Vitest |
-| Infrastructure & CI | GitHub Actions · Vercel |
-| Version control | Git · GitHub |
+| Languages | <img src="https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/SQL-30363D?style=flat-square" alt="SQL"> <img src="https://img.shields.io/badge/Kotlin-30363D?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> |
+| Backend | <img src="https://img.shields.io/badge/Node.js-30363D?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"> <img src="https://img.shields.io/badge/Express-30363D?style=flat-square&logo=express&logoColor=white" alt="Express"> <img src="https://img.shields.io/badge/Flask-30363D?style=flat-square&logo=flask&logoColor=white" alt="Flask"> <img src="https://img.shields.io/badge/REST-30363D?style=flat-square" alt="REST"> |
+| Frontend | <img src="https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/HTML-30363D?style=flat-square&logo=html5&logoColor=white" alt="HTML"> <img src="https://img.shields.io/badge/CSS-30363D?style=flat-square&logo=css&logoColor=white" alt="CSS"> <img src="https://img.shields.io/badge/Tailwind%20CSS-30363D?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> |
+| Mobile | <img src="https://img.shields.io/badge/Android-30363D?style=flat-square&logo=android&logoColor=white" alt="Android"> <img src="https://img.shields.io/badge/Jetpack%20Compose-30363D?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> |
+| AI & machine learning | <img src="https://img.shields.io/badge/Gemini-30363D?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"> <img src="https://img.shields.io/badge/TensorFlow-30363D?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow"> <img src="https://img.shields.io/badge/LangChain-30363D?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"> <img src="https://img.shields.io/badge/RAG-30363D?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Embeddings-30363D?style=flat-square" alt="Embeddings"> |
+| Databases | <img src="https://img.shields.io/badge/MySQL-30363D?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"> <img src="https://img.shields.io/badge/Oracle-30363D?style=flat-square" alt="Oracle"> <img src="https://img.shields.io/badge/SQLite-30363D?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/Supabase-30363D?style=flat-square&logo=supabase&logoColor=white" alt="Supabase"> |
+| Automation & integrations | <img src="https://img.shields.io/badge/n8n-30363D?style=flat-square&logo=n8n&logoColor=white" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-30363D?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"> |
+| Testing | <img src="https://img.shields.io/badge/Vitest-30363D?style=flat-square&logo=vitest&logoColor=white" alt="Vitest"> <img src="https://img.shields.io/badge/Pytest-30363D?style=flat-square&logo=pytest&logoColor=white" alt="Pytest"> |
+| Infrastructure & CI | <img src="https://img.shields.io/badge/GitHub%20Actions-30363D?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Vercel-30363D?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"> <img src="https://img.shields.io/badge/Render-30363D?style=flat-square&logo=render&logoColor=white" alt="Render"> |
+| Version control | <img src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=white" alt="GitHub"> |
 
 ## Contact
 
