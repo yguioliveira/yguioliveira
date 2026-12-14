@@ -15,6 +15,7 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
 <p>Assistente financeiro para MEIs registrarem receitas e despesas, acompanharem o limite anual de faturamento e tirarem dúvidas sobre suas obrigações.</p>
 <p>Implementei a leitura de fotos, áudios e textos com Gemini e o chat que responde com base nos lançamentos e em fontes públicas.</p>
+<p><a href="https://conta-comigo-tau.vercel.app"><img src="./assets/conta-comigo-landing.jpg" width="300" alt="Página inicial do Conta Comigo"></a></p>
 <p><sub>TypeScript · Gemini · Zod</sub></p>
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.md">Notas do projeto</a></p>
 </td>
@@ -24,7 +25,7 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <p>Desenvolvi o agente de cultivo e construí as duas bases que ele consulta, uma sobre manejo do morango e outra sobre doenças e alterações nas folhas.</p>
 <p><a href="./assets/aquavita/validacao-local.jpg"><img src="./assets/aquavita/validacao-local.jpg" width="300" alt="Interface do AquaVita em execução local"></a></p>
 <p><sub>Python · Flask · TensorFlow · LangChain · RAG · Gemini</sub></p>
-<p><a href="aquavita-emf0.onrender.com">Demo</a> · <a href="./projects/aquavita.md">Notas do projeto</a></p>
+<p><a href="https://aquavita-emf0.onrender.com">Demo</a> · <a href="./projects/aquavita.md">Notas do projeto</a></p>
 </td>
 </tr>
 <tr>
@@ -32,6 +33,7 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <h3>C1NC0</h3>
 <p>O leitor cola a URL de uma notícia e recebe indícios sobre o texto e trechos para conferir em outras fontes.</p>
 <p>Desenvolvi o classificador Naive Bayes que a equipe escolheu para o painel e integrei a interface à API.</p>
+<p><a href="https://c1nc0.vercel.app"><img src="./assets/c1nc0-landing.jpg" width="300" alt="Página inicial de análise de notícias do C1NC0"></a></p>
 <p><sub>Python · Naive Bayes · React</sub></p>
 <p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.md">Notas do projeto</a></p>
 </td>
