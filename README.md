@@ -19,11 +19,11 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.md">Notas do projeto</a></p>
 </td>
 <td width="50%" height="240" valign="top">
-<h3>AquaVita</h3>
+<h3><a href="https://github.com/yguioliveira/AquaVita">AquaVita</a></h3>
 <p>Aplicação web com dois agentes para quem planta morangos. Um responde a dúvidas de cultivo com apoio do clima local. O outro analisa fotos das folhas.</p>
 <p>Desenvolvi o agente de cultivo e construí as duas bases que ele consulta, uma sobre manejo do morango e outra sobre doenças e alterações nas folhas.</p>
-<p><sub>Python · RAG · Gemini</sub></p>
-<p><a href="./projects/aquavita.md">Notas do projeto</a></p>
+<p><sub>Python · Flask · TensorFlow · LangChain · RAG · Gemini</sub></p>
+<p><a href="https://github.com/yguioliveira/AquaVita">Repositório</a> · <a href="./projects/aquavita.md">Notas do projeto</a></p>
 </td>
 </tr>
 <tr>
