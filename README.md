@@ -77,4 +77,8 @@ Desenvolvi um sistema de monitoramento para o centro de operações de rede de u
 
 ## Contato
 
-[GitHub](https://github.com/yguioliveira) · [LinkedIn](https://www.linkedin.com/in/guioliveira-dev) · [guioliveira.dev@outlook.com](mailto:guioliveira.dev@outlook.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/guioliveira-dev"><img src="./assets/contact/linkedin.svg" width="112" height="32" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:guioliveira.dev@outlook.com"><img src="./assets/contact/email.svg" width="112" height="32" alt="E-mail: guioliveira.dev@outlook.com"></a>
+</p>
