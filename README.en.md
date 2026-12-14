@@ -19,11 +19,11 @@ I like building software and finding things I can automate. I study Software Eng
 <p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.en.md">Project notes</a></p>
 </td>
 <td width="50%" height="240" valign="top">
-<h3>AquaVita</h3>
+<h3><a href="https://github.com/yguioliveira/AquaVita">AquaVita</a></h3>
 <p>A web app with two agents for strawberry growers. One answers growing questions using local weather data. The other screens photos of leaves.</p>
 <p>I developed the cultivation agent and built its two knowledge bases, one on growing strawberries and the other on diseases and leaf symptoms.</p>
-<p><sub>Python · RAG · Gemini</sub></p>
-<p><a href="./projects/aquavita.en.md">Project notes</a></p>
+<p><sub>Python · Flask · TensorFlow · LangChain · RAG · Gemini</sub></p>
+<p><a href="https://github.com/yguioliveira/AquaVita">Repository</a> · <a href="./projects/aquavita.en.md">Project notes</a></p>
 </td>
 </tr>
 <tr>
