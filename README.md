@@ -30,7 +30,7 @@ Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo 
 </tr>
 <tr>
 <td width="50%" height="240" valign="top">
-<h3>C1NC0</h3>
+<h3><a href="https://github.com/yguioliveira/c1nc0">C1NC0</a></h3>
 <p>O leitor cola a URL de uma notícia e recebe indícios sobre o texto e trechos para conferir em outras fontes.</p>
 <p>Desenvolvi o classificador Naive Bayes que a equipe escolheu para o painel e integrei a interface à API.</p>
 <p><a href="https://c1nc0.vercel.app"><img src="./assets/c1nc0-landing.jpg" width="300" alt="Página inicial de análise de notícias do C1NC0"></a></p>
