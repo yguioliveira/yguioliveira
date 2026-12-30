@@ -15,15 +15,6 @@ Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campin
 
 Desenvolvimento e manutenção de um **sistema de NOC (centro de operações de rede) em produção**, que centraliza centenas de alertas por dia e reúne integrações, automações, painéis e relatórios. O código é privado.
 
-<p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-node.svg"><img src="assets/perfil/logo-node.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;Node.js &nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-js.svg"><img src="assets/perfil/logo-js.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;JavaScript &nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-mysql-dark.svg"><img src="assets/perfil/logo-mysql.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;MySQL<br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-n8n.svg"><img src="assets/perfil/logo-n8n.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;n8n &nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-git.svg"><img src="assets/perfil/logo-git.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;Git &nbsp;&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/logo-actions.svg"><img src="assets/perfil/logo-actions.svg" align="absmiddle" width="18" height="18" alt=""></picture>&nbsp;GitHub&nbsp;Actions
-</p>
-
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
 <p>
