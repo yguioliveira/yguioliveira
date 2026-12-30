@@ -50,9 +50,9 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 
 ### Outros projetos
 
-- **[Gestão de demandas](https://github.com/yguioliveira/PI-II-TIME-10)**, em equipe: login e sessão com Oracle, permissões por perfil e destaque de atrasos.
-- **[MindfulDays](https://github.com/yguioliveira/MindfulDays)**: app Android compilado e testado a partir do workshop de Angélica Oliveira no DevFest Campinas 2026, com auxílio de agentes de programação.
-- **[Ladpy](https://github.com/yguioliveira/Ladpy-Sistema-Votacao)**, em equipe: menus, abertura e encerramento, auditoria e boletim de urna de uma votação simulada.
+- [**Gestão de Demandas**](https://github.com/yguioliveira/PI-II-TIME-10): projeto desenvolvido em equipe durante o segundo semestre de Engenharia de Software na PUC-Campinas. Minha contribuição envolveu autenticação, gerenciamento de sessões, integração com Oracle, controle de permissões e identificação de demandas atrasadas.
+- [**MindfulDays**](https://github.com/yguioliveira/MindfulDays): aplicativo Android desenvolvido a partir do workshop de Angélica Oliveira no DevFest Campinas 2026. Minha contribuição envolveu a evolução da aplicação, implementação de funcionalidades complementares e validação por testes, com auxílio de agentes de programação.
+- [**Ladpy**](https://github.com/yguioliveira/Ladpy-Sistema-Votacao): sistema de votação desenvolvido em equipe durante o primeiro semestre de Engenharia de Software na PUC-Campinas. Minha contribuição envolveu o desenvolvimento dos menus, abertura e encerramento da votação, registros de auditoria e geração do boletim de urna.
 
 ## Tecnologias
 
