@@ -8,4 +8,4 @@ O sistema usa uma transação no MySQL para registrar o voto e atualizar a situa
 
 Trabalhei nos menus, na abertura e no encerramento da votação, nos registros de auditoria e no boletim de urna.
 
-[Voltar aos projetos](../README.md#projetos-em-destaque)
+[Voltar aos projetos](../README.md#projetos)

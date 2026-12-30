@@ -12,4 +12,4 @@ A interface usa Kotlin, Jetpack Compose e Material 3. Na arquitetura MVVM, os Vi
 
 O relatório registra 17 testes aprovados (6 JVM, 7 instrumentados e 4 em Python). O backend Python oferece integração opcional com Gemini. Esse caminho foi testado apenas com mocks e transporte controlado. [Relatório de validação](https://github.com/yguioliveira/MindfulDays/blob/main/docs/VALIDACAO.md)
 
-[Release v1.0.0-demo](https://github.com/yguioliveira/MindfulDays/releases/tag/v1.0.0-demo) · [Baixar APK](https://github.com/yguioliveira/MindfulDays/releases/download/v1.0.0-demo/MindfulDays-demo.apk) · [Voltar aos projetos](../README.md#projetos-em-destaque)
+[Release v1.0.0-demo](https://github.com/yguioliveira/MindfulDays/releases/tag/v1.0.0-demo) · [Baixar APK](https://github.com/yguioliveira/MindfulDays/releases/download/v1.0.0-demo/MindfulDays-demo.apk) · [Voltar aos projetos](../README.md#projetos)

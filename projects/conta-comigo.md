@@ -8,4 +8,4 @@ Implementei a extração dos dados com Gemini e a validação do rascunho com Zo
 
 [PR da ingestão](https://github.com/ArthurSenna25/conta-comigo/pull/10) · [PR do chat](https://github.com/ArthurSenna25/conta-comigo/pull/26)
 
-[Voltar aos projetos](../README.md#projetos-em-destaque)
+[Voltar aos projetos](../README.md#projetos)
