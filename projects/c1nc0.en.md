@@ -12,6 +12,10 @@ The panel highlights passages worth checking. When an article cites a figure, fo
 
 We agreed on a methodology, selected a news dataset and prepared it for supervised learning experiments. We also tested unsupervised models, explored the data and reviewed the project before delivery.
 
-I developed the Naive Bayes classifier that the team selected for the final version. I also connected the React interface to the Python API and worked on the guided review of authorship, dates and links.
+I developed the Naive Bayes classifier that the team selected for the final version. I also helped connect the React interface to the Python API and worked on the guided review of authorship, dates and links.
 
-[Demo](https://c1nc0.vercel.app) · [Back to projects](../README.en.md#selected-projects)
+## Team and versions
+
+The original work is in the [team repository](https://github.com/GuiPreventi/C1NC0). [My repository](https://github.com/yguioliveira/c1nc0) includes improvements I made after delivery.
+
+[Demo](https://c1nc0.vercel.app) · [Back to projects](../README.en.md#projects)

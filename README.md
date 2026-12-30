@@ -1,84 +1,75 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="./assets/monogram-centered-compact-pt.svg">
-  <img src="./assets/monogram-centered-pt.svg" width="100%" alt="Guilherme Oliveira — Engenharia de Software. Desenvolvimento, IA e automação.">
-</picture>
+<p align="center"><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/hero-1-dark.webp"><img src="assets/perfil/hero-1-light.webp" width="415" align="top" alt="Guilherme Oliveira, desenvolvedor de software."></picture></a><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/hero-2-dark.webp"><img src="assets/perfil/hero-2-light.webp" width="415" align="top" alt="Engenharia de Software na PUC-Campinas e residência em IA no Instituto Eldorado."></picture></a></p>
 
-<p align="right"><sub><a href="./README.en.md" lang="en">English</a> · <b>Português (Brasil)</b></sub></p>
+Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campinas e residente em Inteligência Artificial no Instituto Eldorado. Desenvolvo aplicações web, integrações e automações, com foco em backend e IA aplicada.
 
-Gosto de desenvolver software e de descobrir o que dá para automatizar. Estudo Engenharia de Software na **PUC-Campinas**, trabalho com IA na residência do **Instituto Eldorado** e também atuo como desenvolvedor freelancer.
-
-## Projetos em destaque
-
-<table>
-<tr>
-<td width="50%" height="240" valign="top">
-<h3><a href="https://github.com/ArthurSenna25/conta-comigo">Conta Comigo</a></h3>
-<p>Assistente financeiro para MEIs registrarem receitas e despesas, acompanharem o limite anual de faturamento e tirarem dúvidas sobre suas obrigações.</p>
-<p>Implementei a leitura de fotos, áudios e textos com Gemini e o chat que responde com base nos lançamentos e em fontes públicas.</p>
-<p><a href="https://conta-comigo-tau.vercel.app"><img src="./assets/conta-comigo-landing.jpg" width="300" alt="Página inicial do Conta Comigo"></a></p>
-<p><sub>TypeScript · Next.js · React · Supabase · Gemini · Zod · Vitest</sub></p>
-<p><a href="https://conta-comigo-tau.vercel.app">Demo</a> · <a href="./projects/conta-comigo.md">Notas do projeto</a></p>
-</td>
-<td width="50%" height="240" valign="top">
-<h3><a href="https://github.com/yguioliveira/AquaVita">AquaVita</a></h3>
-<p>Aplicação web com dois agentes para quem planta morangos. Um responde a dúvidas de cultivo com apoio do clima local. O outro analisa fotos das folhas.</p>
-<p>Desenvolvi o agente de cultivo e construí as duas bases que ele consulta, uma sobre manejo do morango e outra sobre doenças e alterações nas folhas.</p>
-<p><a href="./assets/aquavita/validacao-local.jpg"><img src="./assets/aquavita/validacao-local.jpg" width="300" alt="Interface do AquaVita em execução local"></a></p>
-<p><sub>Python · Flask · TensorFlow/Keras · LangChain · RAG · Gemini · OpenCV · Grad-CAM</sub></p>
-<p><a href="https://aquavita-emf0.onrender.com">Demo</a> · <a href="./projects/aquavita.md">Notas do projeto</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" height="240" valign="top">
-<h3><a href="https://github.com/yguioliveira/c1nc0">C1NC0</a></h3>
-<p>O leitor cola a URL de uma notícia e recebe indícios sobre o texto e trechos para conferir em outras fontes.</p>
-<p>Desenvolvi o classificador Naive Bayes que a equipe escolheu para o painel e integrei a interface à API.</p>
-<p><a href="https://c1nc0.vercel.app"><img src="./assets/c1nc0-landing.jpg" width="300" alt="Página inicial de análise de notícias do C1NC0"></a></p>
-<p><sub>Python · React · REST API · Naive Bayes · Machine Learning</sub></p>
-<p><a href="https://c1nc0.vercel.app">Demo</a> · <a href="./projects/c1nc0.md">Notas do projeto</a></p>
-</td>
-<td width="50%" height="240" valign="top">
-<h3><a href="https://github.com/yguioliveira/MindfulDays">MindfulDays</a></h3>
-<p>App Android de mindfulness com uma reflexão diária, meditação de dez minutos e lembretes. Funciona offline.</p>
-<p>Compilei e testei o app no emulador a partir do workshop de Angélica Oliveira no DevFest Campinas 2026, com auxílio de agentes de programação.</p>
-<p><a href="https://github.com/yguioliveira/MindfulDays/tree/main/docs/screenshots"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mobile/mindfuldays-dark.png"><img src="./assets/mobile/mindfuldays-light.png" width="218" alt="Telas do MindfulDays: atitude do dia, temporizador de meditação e preferências de lembretes."></picture></a></p>
-<p><sub>Kotlin · Android · Jetpack Compose · Material 3 · MVVM · Coroutines · StateFlow</sub></p>
-<p><a href="https://github.com/yguioliveira/MindfulDays/releases/download/v1.0.0-demo/MindfulDays-demo.apk">Baixar APK</a> · <a href="./projects/mindfuldays.md">Notas do projeto</a></p>
-</td>
-</tr>
-</table>
+<p>
+<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="LinkedIn de Guilherme Oliveira"></a>&nbsp;&nbsp;
+<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Enviar e-mail para guioliveira.dev@outlook.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="README.en.md" hreflang="en"><sub>English version</sub></a>
+</p>
 
 ## Experiência
 
-**Instituto Eldorado × PUC-Campinas** · Residente Tecnológico em Inteligência Artificial  
-Agosto de 2026 – presente
-
-A residência combina formação presencial em inteligência artificial, machine learning e análise de dados com desafios práticos. Em equipe, preparamos dados, testamos modelos e avaliamos quais abordagens fazem sentido para cada problema.
-
-**Freelance** · Desenvolvedor de software  
-Junho de 2026 – presente
-
-Desenvolvi um sistema de monitoramento para o centro de operações de rede de uma empresa de tecnologia e cibersegurança. O sistema reúne alertas de e-mail e Telegram com n8n e alimenta um painel em produção com Node.js e SQLite.
-
-## Tecnologias e ferramentas
-
-| Área | Tecnologias |
-| --- | --- |
-| Linguagens | <img src="https://img.shields.io/badge/Python-30363D?style=flat-square&logo=python&logoColor=3776AB" alt="Python"> <img src="https://img.shields.io/badge/TypeScript-30363D?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-30363D?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript"> <img src="https://img.shields.io/badge/Kotlin-30363D?style=flat-square&logo=kotlin&logoColor=A97BFF" alt="Kotlin"> |
-| Backend | <img src="https://img.shields.io/badge/Node.js-30363D?style=flat-square&logo=nodedotjs&logoColor=83CD29" alt="Node.js"> <img src="https://img.shields.io/badge/Express-30363D?style=flat-square&logo=express&logoColor=FFFFFF" alt="Express"> <img src="https://img.shields.io/badge/Flask-30363D?style=flat-square&logo=flask&logoColor=FFFFFF" alt="Flask"> |
-| Frontend | <img src="https://img.shields.io/badge/React-30363D?style=flat-square&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js"> <img src="https://img.shields.io/badge/HTML-30363D?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML"> <img src="https://img.shields.io/badge/CSS-30363D?style=flat-square&logo=css&logoColor=663399" alt="CSS"> <img src="https://img.shields.io/badge/Tailwind%20CSS-30363D?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS"> |
-| Mobile | <img src="https://img.shields.io/badge/Android-30363D?style=flat-square&logo=android&logoColor=3DDC84" alt="Android"> <img src="https://img.shields.io/badge/Jetpack%20Compose-30363D?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose"> |
-| IA e machine learning | <img src="https://img.shields.io/badge/Gemini-30363D?style=flat-square&logo=googlegemini&logoColor=8E9BFF" alt="Gemini"> <img src="https://img.shields.io/badge/TensorFlow-30363D?style=flat-square&logo=tensorflow&logoColor=FF6F00" alt="TensorFlow"> <img src="https://img.shields.io/badge/LangChain-30363D?style=flat-square&logo=langchain&logoColor=70C9A8" alt="LangChain"> |
-| Bancos de dados | <img src="https://img.shields.io/badge/MySQL-30363D?style=flat-square&logo=mysql&logoColor=61A5C2" alt="MySQL"> <img src="./assets/technologies/oracle.svg" alt="Oracle"> <img src="https://img.shields.io/badge/SQLite-30363D?style=flat-square&logo=sqlite&logoColor=66B9E8" alt="SQLite"> <img src="https://img.shields.io/badge/Supabase-30363D?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase"> |
-| Automação e integrações | <img src="https://img.shields.io/badge/n8n-30363D?style=flat-square&logo=n8n&logoColor=EA4B71" alt="n8n"> <img src="https://img.shields.io/badge/Telegram-30363D?style=flat-square&logo=telegram&logoColor=26A5E4" alt="Telegram"> |
-| Testes | <img src="https://img.shields.io/badge/Vitest-30363D?style=flat-square&logo=vitest&logoColor=A9C936" alt="Vitest"> <img src="https://img.shields.io/badge/Pytest-30363D?style=flat-square&logo=pytest&logoColor=2DAAE1" alt="Pytest"> |
-| Infraestrutura e CI | <img src="https://img.shields.io/badge/GitHub%20Actions-30363D?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Vercel-30363D?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel"> <img src="https://img.shields.io/badge/Render-30363D?style=flat-square&logo=render&logoColor=A78BFA" alt="Render"> |
-| Controle de versão | <img src="https://img.shields.io/badge/Git-30363D?style=flat-square&logo=git&logoColor=F05032" alt="Git"> <img src="https://img.shields.io/badge/GitHub-30363D?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"> |
-
-## Contato
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/guioliveira-dev"><img src="./assets/contact/linkedin.svg" width="112" height="32" alt="LinkedIn"></a>
-  &nbsp;
-  <a href="mailto:guioliveira.dev@outlook.com"><img src="./assets/contact/email.svg" width="112" height="32" alt="E-mail: guioliveira.dev@outlook.com"></a>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
+<strong>Desenvolvedor de Software&nbsp;· Freelance</strong><br>
+<sub>Empresa de tecnologia e cibersegurança | desde junho de 2026</sub>
+<br clear="left">
 </p>
+
+Desenvolvimento e manutenção de um sistema de monitoramento de redes (NOC) em produção, responsável por centralizar centenas de alertas diariamente, integrando automações, dashboards e relatórios.
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-residencia-dark.svg"><img src="assets/perfil/exp-residencia-light.svg" align="left" width="44" height="64" alt=""></picture>
+<strong>Residência Tecnológica em IA</strong><br>
+<sub>Instituto Eldorado e PUC-Campinas | desde agosto de 2026</sub>
+<br clear="left">
+</p>
+
+Formação prática em inteligência artificial, com desenvolvimento colaborativo de soluções baseadas em machine learning, agentes inteligentes e recuperação de conhecimento (RAG), aplicadas a desafios reais.
+
+## Projetos
+
+<p align="center"><a href="https://github.com/ArthurSenna25/conta-comigo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/cc-1-dark.webp"><img src="assets/perfil/cc-1-light.webp" width="415" align="top" alt="Conta Comigo, assistente financeiro com IA para MEIs, finalista presencial do Hack Brasil 2026. TypeScript, Next.js, Supabase e Gemini."></picture></a><a href="https://conta-comigo-tau.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/cc-2-dark.webp"><img src="assets/perfil/cc-2-light.webp" width="415" align="top" alt="Página inicial do Conta Comigo e rascunho de lançamento criado pela IA na simulação."></picture></a></p>
+
+**Minha contribuição no Conta Comigo:** a entrada por foto, áudio e texto com Gemini, o chat que responde com base nos lançamentos e em fontes públicas, os endpoints envolvidos e a avaliação das respostas da IA.<br>
+**Equipe:** Arthur de Senna Nardi Cortina, Murilo Xavier Sarra da Cunha, Pedro Henrique de Oliveira Frigeri e eu.<br>
+[Abrir demo](https://conta-comigo-tau.vercel.app) | [Código](https://github.com/ArthurSenna25/conta-comigo) | [Avaliação da IA](https://github.com/ArthurSenna25/conta-comigo/blob/main/docs/handoff/avaliacao-ia/CONSOLIDADO-AVALIACAO-IA.md) | [Notas](projects/conta-comigo.md)
+<br><sub>Imagem: página pública e simulação com dados fictícios.</sub>
+
+<p align="center"><a href="https://github.com/yguioliveira/AquaVita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/av-dark.webp"><img src="assets/perfil/av-light.webp" width="415" align="top" alt="AquaVita, triagem de folhas e orientação de cultivo para produtores de morango. Python, Flask, LangChain e TensorFlow."></picture></a><a href="https://github.com/yguioliveira/c1nc0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/c1-dark.webp"><img src="assets/perfil/c1-light.webp" width="415" align="top" alt="C1NC0, leitura crítica de notícias com apoio de machine learning. Python, FastAPI, React e Naive Bayes."></picture></a></p>
+
+**Minha contribuição no AquaVita:** o agente de cultivo, as duas bases de conhecimento que ele consulta, a busca por similaridade (RAG) e a integração com as ferramentas. A rede visual e os demais componentes são trabalho da equipe.<br>
+[Abrir demo](https://aquavita-emf0.onrender.com) | [Código](https://github.com/yguioliveira/AquaVita) | [Notas](projects/aquavita.md)
+<br><sub>A arte é uma ilustração, não uma tela do sistema. O primeiro acesso à demo pode levar cerca de um minuto.</sub>
+
+**Minha contribuição no C1NC0:** no projeto da equipe, o classificador Naive Bayes e parte da integração entre interface e API. O meu repositório inclui melhorias posteriores à entrega.<br>
+[Abrir demo](https://c1nc0.vercel.app) | [Minha versão](https://github.com/yguioliveira/c1nc0) | [Repositório da equipe](https://github.com/GuiPreventi/C1NC0) | [Notas](projects/c1nc0.md)
+
+### Outros projetos
+
+- **[Gestão de demandas](https://github.com/yguioliveira/PI-II-TIME-10)**, em equipe: login e sessão com Oracle, permissões por perfil e destaque de atrasos.
+- **[MindfulDays](https://github.com/yguioliveira/MindfulDays)**: app Android compilado e testado a partir do workshop de Angélica Oliveira no DevFest Campinas 2026, com auxílio de agentes de programação.
+- **[Ladpy](https://github.com/yguioliveira/Ladpy-Sistema-Votacao)**, em equipe: menus, abertura e encerramento, auditoria e boletim de urna de uma votação simulada.
+
+## Tecnologias
+
+<p align="center"><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-lang-dark.webp"><img src="assets/perfil/tech-lang-light.webp" width="415" align="top" alt="Linguagens: Python, TypeScript, JavaScript e C"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-back-dark.webp"><img src="assets/perfil/tech-back-light.webp" width="415" align="top" alt="Backend: Node.js, Express.js e FastAPI"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-front-dark.webp"><img src="assets/perfil/tech-front-light.webp" width="415" align="top" alt="Frontend: HTML5, CSS3, React e Next.js"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-ai-dark.webp"><img src="assets/perfil/tech-ai-light.webp" width="415" align="top" alt="Inteligência artificial: Gemini, LangChain e scikit-learn"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-data-dark.webp"><img src="assets/perfil/tech-data-light.webp" width="415" align="top" alt="Banco de dados: MySQL, Oracle, Supabase e SQLite"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-auto-dark.webp"><img src="assets/perfil/tech-auto-light.webp" width="415" align="top" alt="Automação e versionamento: n8n, Git e GitHub Actions"></picture></a></p>
+
+## Formação acadêmica
+
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-formacao-dark.svg"><img src="assets/perfil/exp-formacao-light.svg" align="left" width="44" height="64" alt=""></picture>
+<strong>Engenharia de Software</strong><br>
+<sub>Pontifícia Universidade Católica de Campinas</sub><br>
+<sub>Bacharelado | 2026–2029 (conclusão prevista)</sub>
+<br clear="left">
+</p>
+
+Formação voltada à engenharia e ao desenvolvimento de software, com fundamentos em algoritmos, estruturas de dados, bancos de dados, engenharia de requisitos e desenvolvimento de projetos colaborativos.
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
+
+**Inglês:** nível básico.
