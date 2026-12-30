@@ -8,13 +8,13 @@ I'm a software developer, a Software Engineering student at PUC-Campinas and an 
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
-<strong>Software Developer&nbsp;· Freelance</strong><br>
-<sub>Technology and cybersecurity company</sub><br>
+<strong>Software Developer</strong><br>
+<sub>Self-employed</sub><br>
 <sub>since June 2026</sub>
 <br clear="left">
 </p>
 
-Development and maintenance of a network monitoring system (NOC) in production, responsible for centralizing hundreds of alerts daily, integrating automations, dashboards and reports.
+I build software for process automation, systems integration and operations management. One of these projects is a network monitoring system (NOC) for a technology and cybersecurity company, which centralizes hundreds of alerts every day in production.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 

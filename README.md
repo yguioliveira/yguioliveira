@@ -8,13 +8,13 @@ Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campin
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
-<strong>Desenvolvedor de Software&nbsp;· Freelance</strong><br>
-<sub>Empresa de tecnologia e cibersegurança</sub><br>
+<strong>Desenvolvedor de Software</strong><br>
+<sub>Autônomo</sub><br>
 <sub>desde junho de 2026</sub>
 <br clear="left">
 </p>
 
-Desenvolvimento e manutenção de um sistema de monitoramento de redes (NOC) em produção, responsável por centralizar centenas de alertas diariamente, integrando automações, dashboards e relatórios.
+Desenvolvimento de soluções de software voltadas à automação de processos, integração de sistemas e gestão de operações. Entre os projetos desenvolvidos, destaca-se um sistema de monitoramento de redes (NOC) para uma empresa de tecnologia e cibersegurança, responsável por centralizar centenas de alertas diariamente em ambiente de produção.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
