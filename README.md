@@ -41,11 +41,11 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 
 <p align="center"><a href="https://github.com/yguioliveira/AquaVita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/av-dark.webp"><img src="assets/perfil/av-light.webp" width="415" align="top" alt="AquaVita, triagem de folhas e orientação de cultivo para produtores de morango. Python, Flask, LangChain e TensorFlow. Tela com uma pergunta, a resposta do agente de cultivo e as fontes."></picture></a><a href="https://github.com/yguioliveira/c1nc0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/c1-dark.webp"><img src="assets/perfil/c1-light.webp" width="415" align="top" alt="C1NC0, leitura crítica de notícias com apoio de machine learning. Python, FastAPI, React e Naive Bayes."></picture></a></p>
 
-**Minha contribuição no AquaVita:** o agente de cultivo, as duas bases de conhecimento que ele consulta, a busca por similaridade (RAG) e a integração com as ferramentas. A rede visual e os demais componentes são trabalho da equipe.<br>
+**Minha contribuição no AquaVita:** projeto desenvolvido em equipe durante a Residência Tecnológica em IA, no qual fui responsável pelo desenvolvimento do agente de cultivo, pela construção de duas bases de conhecimento, pela implementação de mecanismos de recuperação de conhecimento (RAG) e pela integração com ferramentas de apoio à tomada de decisões.<br>
 [Abrir demo](https://aquavita-emf0.onrender.com) | [Código](https://github.com/yguioliveira/AquaVita) | [Notas](projects/aquavita.md)
-<br><sub>Imagem: tela da demo com uma pergunta de exemplo. O logotipo e os trechos das publicações foram ocultados. O primeiro acesso à demo pode levar cerca de um minuto.</sub>
+<br><sub>O primeiro acesso à demo pode levar cerca de um minuto.</sub>
 
-**Minha contribuição no C1NC0:** no projeto da equipe, o classificador Naive Bayes e parte da integração entre interface e API. O meu repositório inclui melhorias posteriores à entrega.<br>
+**Minha contribuição no C1NC0:** projeto desenvolvido em equipe durante a Residência Tecnológica em IA, no qual fui responsável pelo classificador Naive Bayes e participei da integração entre a interface e a API. Após a entrega, continuei evoluindo minha versão da aplicação, com melhorias na interface, segurança e testes automatizados.<br>
 [Abrir demo](https://c1nc0.vercel.app) | [Código](https://github.com/yguioliveira/c1nc0) | [Notas](projects/c1nc0.md)
 
 ### Outros projetos
