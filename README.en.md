@@ -2,11 +2,11 @@
 
 I'm a software developer, a Software Engineering student at PUC-Campinas and an Artificial Intelligence resident at Instituto Eldorado. I build web applications, integrations and automations, with a focus on backend and applied AI.
 
-<p>
-<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="Guilherme Oliveira on LinkedIn"></a>&nbsp;&nbsp;
-<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Send an e-mail to guioliveira.dev@outlook.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="README.md" hreflang="pt-BR"><sub>Versão em português</sub></a>
+<p align="center">
+<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-linkedin-dark.svg"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="Guilherme Oliveira on LinkedIn"></picture></a>&nbsp;&nbsp;
+<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-email-dark.svg"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Send an e-mail to guioliveira.dev@outlook.com"></picture></a>
 </p>
+<p align="right"><a href="README.md" hreflang="pt-BR"><sub>Versão em português</sub></a></p>
 
 ## Experience
 

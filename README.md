@@ -2,11 +2,11 @@
 
 Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campinas e residente em Inteligência Artificial no Instituto Eldorado. Desenvolvo aplicações web, integrações e automações, com foco em backend e IA aplicada.
 
-<p>
-<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="LinkedIn de Guilherme Oliveira"></a>&nbsp;&nbsp;
-<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Enviar e-mail para guioliveira.dev@outlook.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="README.en.md" hreflang="en"><sub>English version</sub></a>
+<p align="center">
+<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-linkedin-dark.svg"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="LinkedIn de Guilherme Oliveira"></picture></a>&nbsp;&nbsp;
+<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-email-dark.svg"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Enviar e-mail para guioliveira.dev@outlook.com"></picture></a>
 </p>
+<p align="right"><a href="README.en.md" hreflang="en"><sub>English version</sub></a></p>
 
 ## Experiência
 
