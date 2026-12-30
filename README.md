@@ -46,7 +46,7 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 <br><sub>Imagem: tela da demo com uma pergunta de exemplo. O logotipo e os trechos das publicações foram ocultados. O primeiro acesso à demo pode levar cerca de um minuto.</sub>
 
 **Minha contribuição no C1NC0:** no projeto da equipe, o classificador Naive Bayes e parte da integração entre interface e API. O meu repositório inclui melhorias posteriores à entrega.<br>
-[Abrir demo](https://c1nc0.vercel.app) | [Minha versão](https://github.com/yguioliveira/c1nc0) | [Repositório da equipe](https://github.com/GuiPreventi/C1NC0) | [Notas](projects/c1nc0.md)
+[Abrir demo](https://c1nc0.vercel.app) | [Código](https://github.com/yguioliveira/c1nc0) | [Notas](projects/c1nc0.md)
 
 ### Outros projetos
 
