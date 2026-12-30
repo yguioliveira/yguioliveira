@@ -1,19 +1,16 @@
+<p align="right"><a href="README.md" hreflang="pt-BR"><sub>Versão em português</sub></a></p>
+
 <p align="center"><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/en/hero-1-dark.webp"><img src="assets/perfil/en/hero-1-light.webp" width="415" align="top" alt="Guilherme Oliveira, software developer."></picture></a><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/en/hero-2-dark.webp"><img src="assets/perfil/en/hero-2-light.webp" width="415" align="top" alt="Software Engineering at PUC-Campinas and AI residency at Instituto Eldorado."></picture></a></p>
 
 I'm a software developer, a Software Engineering student at PUC-Campinas and an Artificial Intelligence resident at Instituto Eldorado. I build web applications, integrations and automations, with a focus on backend and applied AI.
-
-<p align="center">
-<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-linkedin-dark.svg"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="Guilherme Oliveira on LinkedIn"></picture></a>&nbsp;&nbsp;
-<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/contato-email-dark.svg"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Send an e-mail to guioliveira.dev@outlook.com"></picture></a>
-</p>
-<p align="right"><a href="README.md" hreflang="pt-BR"><sub>Versão em português</sub></a></p>
 
 ## Experience
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
 <strong>Software Developer&nbsp;· Freelance</strong><br>
-<sub>Technology and cybersecurity company | since June 2026</sub>
+<sub>Technology and cybersecurity company</sub><br>
+<sub>since June 2026</sub>
 <br clear="left">
 </p>
 
@@ -24,7 +21,8 @@ Development and maintenance of a network monitoring system (NOC) in production, 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-residencia-dark.svg"><img src="assets/perfil/exp-residencia-light.svg" align="left" width="44" height="64" alt=""></picture>
 <strong>AI Technology Residency</strong><br>
-<sub>Instituto Eldorado and PUC-Campinas | since August 2026</sub>
+<sub>Instituto Eldorado and PUC-Campinas</sub><br>
+<sub>since August 2026</sub>
 <br clear="left">
 </p>
 
@@ -34,25 +32,32 @@ Hands-on training in artificial intelligence, with collaborative development of 
 
 <p align="center"><a href="https://github.com/ArthurSenna25/conta-comigo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/en/cc-1-dark.webp"><img src="assets/perfil/en/cc-1-light.webp" width="415" align="top" alt="Conta Comigo, AI finance assistant for Brazilian micro-entrepreneurs, in-person finalist at Hack Brasil 2026. TypeScript, Next.js, Supabase and Gemini."></picture></a><a href="https://conta-comigo-tau.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/cc-2-dark.webp"><img src="assets/perfil/cc-2-light.webp" width="415" align="top" alt="Conta Comigo home page and a draft entry created by the AI in the simulation, in Portuguese."></picture></a></p>
 
-**My contribution to Conta Comigo:** photo, audio and text input with Gemini, the chat that answers from the recorded entries and public sources, the related endpoints and the evaluation of the AI's answers.<br>
-**Team:** Arthur de Senna Nardi Cortina, Murilo Xavier Sarra da Cunha, Pedro Henrique de Oliveira Frigeri and me.<br>
+**My contribution to Conta Comigo:** a team project and in-person finalist at Hack Brasil 2026, in which I worked on integrating multimodal artificial intelligence with Gemini, processing information from text, images and audio, developing API endpoints, integrating the finance assistant with the application's data and evaluating the responses.
+
+**Team:** Arthur de Senna Nardi Cortina, Guilherme Lima de Oliveira, Murilo Xavier Sarra da Cunha and Pedro Henrique de Oliveira Frigeri.
+
 [Live demo](https://conta-comigo-tau.vercel.app) | [Code](https://github.com/ArthurSenna25/conta-comigo) | [AI evaluation (in Portuguese)](https://github.com/ArthurSenna25/conta-comigo/blob/main/docs/handoff/avaliacao-ia/CONSOLIDADO-AVALIACAO-IA.md) | [Notes](projects/conta-comigo.en.md)
-<br><sub>Image: public page and a simulation with fictional data. The product is in Portuguese.</sub>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
 <p align="center"><a href="https://github.com/yguioliveira/AquaVita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/en/av-dark.webp"><img src="assets/perfil/en/av-light.webp" width="415" align="top" alt="AquaVita, leaf screening and growing guidance for strawberry farmers. Python, Flask, LangChain and TensorFlow. Screen with a question, the growing agent's answer and its sources."></picture></a><a href="https://github.com/yguioliveira/c1nc0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/en/c1-dark.webp"><img src="assets/perfil/en/c1-light.webp" width="415" align="top" alt="C1NC0, critical news reading supported by machine learning. Python, FastAPI, React and Naive Bayes."></picture></a></p>
 
-**My contribution to AquaVita:** the cultivation agent, the two knowledge bases it consults, similarity search (RAG) and tool integration. The vision network and the other components are the team's work.<br>
+**My contribution to AquaVita:** a team project developed during the AI Technology Residency, in which I was responsible for developing the cultivation agent, building two knowledge bases, implementing retrieval-augmented generation (RAG) mechanisms and integrating it with decision-support tools.<br>
 [Live demo](https://aquavita-emf0.onrender.com) | [Code](https://github.com/yguioliveira/AquaVita) | [Notes](projects/aquavita.en.md)
-<br><sub>Image: the live demo, in Portuguese, with a sample question. The logo and the publication excerpts were hidden. The first visit to the demo may take about a minute.</sub>
+<br><sub>The first visit to the demo may take about a minute.</sub>
 
-**My contribution to C1NC0:** in the team project, the Naive Bayes classifier and part of the integration between the interface and the API. My repository includes improvements made after delivery.<br>
-[Live demo](https://c1nc0.vercel.app) | [My version](https://github.com/yguioliveira/c1nc0) | [Team repository](https://github.com/GuiPreventi/C1NC0) | [Notes](projects/c1nc0.en.md)
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
+
+**My contribution to C1NC0:** a team project developed during the AI Technology Residency, in which I was responsible for the Naive Bayes classifier and took part in the integration between the interface and the API. After delivery, I continued to evolve my version of the application, with improvements to the interface, security and automated tests.<br>
+[Live demo](https://c1nc0.vercel.app) | [Code](https://github.com/yguioliveira/c1nc0) | [Notes](projects/c1nc0.en.md)
 
 ### Other projects
 
-- **[Demand management](https://github.com/yguioliveira/PI-II-TIME-10)**, team project: login and sessions with Oracle, role-based permissions and overdue highlighting.
-- **[MindfulDays](https://github.com/yguioliveira/MindfulDays)**: Android app compiled and tested, built from Angélica Oliveira's workshop at DevFest Campinas 2026 with help from coding agents.
-- **[Ladpy](https://github.com/yguioliveira/Ladpy-Sistema-Votacao)**, team project: menus, poll opening and closing, audit logs and the results report of a simulated election.
+- [**Demand Management**](https://github.com/yguioliveira/PI-II-TIME-10): a team project developed during the second semester of the Software Engineering program at PUC-Campinas. My contribution covered authentication, session management, Oracle integration, permission control and identification of overdue demands.
+
+- [**MindfulDays**](https://github.com/yguioliveira/MindfulDays): an Android app developed from Angélica Oliveira's workshop at DevFest Campinas 2026. My contribution involved evolving the application, implementing additional features and validating them through tests, with the help of coding agents.
+
+- [**Ladpy**](https://github.com/yguioliveira/Ladpy-Sistema-Votacao): a voting system developed by a team during the first semester of the Software Engineering program at PUC-Campinas. My contribution involved developing the menus, opening and closing the vote, keeping audit logs and generating the final tally report.
 
 ## Technologies
 
