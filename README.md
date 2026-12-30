@@ -1,15 +1,16 @@
+<p align="right"><a href="README.en.md" hreflang="en"><sub>English version</sub></a></p>
+
 <p align="center"><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/hero-1-dark.webp"><img src="assets/perfil/hero-1-light.webp" width="415" align="top" alt="Guilherme Oliveira, desenvolvedor de software."></picture></a><a href="https://www.linkedin.com/in/guioliveira-dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/hero-2-dark.webp"><img src="assets/perfil/hero-2-light.webp" width="415" align="top" alt="Engenharia de Software na PUC-Campinas e residência em IA no Instituto Eldorado."></picture></a></p>
 
 Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campinas e residente em Inteligência Artificial no Instituto Eldorado. Desenvolvo aplicações web, integrações e automações, com foco em backend e IA aplicada.
-
-<p align="right"><a href="README.en.md" hreflang="en"><sub>English version</sub></a></p>
 
 ## Experiência
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
 <strong>Desenvolvedor de Software&nbsp;· Freelance</strong><br>
-<sub>Empresa de tecnologia e cibersegurança | desde junho de 2026</sub>
+<sub>Empresa de tecnologia e cibersegurança</sub><br>
+<sub>desde junho de 2026</sub>
 <br clear="left">
 </p>
 
@@ -20,7 +21,8 @@ Desenvolvimento e manutenção de um sistema de monitoramento de redes (NOC) em 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-residencia-dark.svg"><img src="assets/perfil/exp-residencia-light.svg" align="left" width="44" height="64" alt=""></picture>
 <strong>Residência Tecnológica em IA</strong><br>
-<sub>Instituto Eldorado e PUC-Campinas | desde agosto de 2026</sub>
+<sub>Instituto Eldorado e PUC-Campinas</sub><br>
+<sub>desde agosto de 2026</sub>
 <br clear="left">
 </p>
 
@@ -30,9 +32,13 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 
 <p align="center"><a href="https://github.com/ArthurSenna25/conta-comigo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/cc-1-dark.webp"><img src="assets/perfil/cc-1-light.webp" width="415" align="top" alt="Conta Comigo, assistente financeiro com IA para MEIs, finalista presencial do Hack Brasil 2026. TypeScript, Next.js, Supabase e Gemini."></picture></a><a href="https://conta-comigo-tau.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/cc-2-dark.webp"><img src="assets/perfil/cc-2-light.webp" width="415" align="top" alt="Página inicial do Conta Comigo e rascunho de lançamento criado pela IA na simulação."></picture></a></p>
 
-**Minha contribuição no Conta Comigo:** projeto desenvolvido em equipe e finalista presencial do Hack Brasil 2026, no qual atuei na integração de inteligência artificial multimodal com Gemini, no processamento de informações por texto, imagem e áudio, no desenvolvimento de endpoints da API, na integração do assistente financeiro com os dados da aplicação e na avaliação das respostas.<br>
-**Equipe:** Arthur de Senna Nardi Cortina, Guilherme Lima de Oliveira, Murilo Xavier Sarra da Cunha e Pedro Henrique de Oliveira Frigeri.<br>
+**Minha contribuição no Conta Comigo:** projeto desenvolvido em equipe e finalista presencial do Hack Brasil 2026, no qual atuei na integração de inteligência artificial multimodal com Gemini, no processamento de informações por texto, imagem e áudio, no desenvolvimento de endpoints da API, na integração do assistente financeiro com os dados da aplicação e na avaliação das respostas.
+
+**Equipe:** Arthur de Senna Nardi Cortina, Guilherme Lima de Oliveira, Murilo Xavier Sarra da Cunha e Pedro Henrique de Oliveira Frigeri.
+
 [Abrir demo](https://conta-comigo-tau.vercel.app) | [Código](https://github.com/ArthurSenna25/conta-comigo) | [Avaliação da IA](https://github.com/ArthurSenna25/conta-comigo/blob/main/docs/handoff/avaliacao-ia/CONSOLIDADO-AVALIACAO-IA.md) | [Notas](projects/conta-comigo.md)
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
 <p align="center"><a href="https://github.com/yguioliveira/AquaVita"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/av-dark.webp"><img src="assets/perfil/av-light.webp" width="415" align="top" alt="AquaVita, triagem de folhas e orientação de cultivo para produtores de morango. Python, Flask, LangChain e TensorFlow. Tela com uma pergunta, a resposta do agente de cultivo e as fontes."></picture></a><a href="https://github.com/yguioliveira/c1nc0"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/c1-dark.webp"><img src="assets/perfil/c1-light.webp" width="415" align="top" alt="C1NC0, leitura crítica de notícias com apoio de machine learning. Python, FastAPI, React e Naive Bayes."></picture></a></p>
 
@@ -40,13 +46,17 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 [Abrir demo](https://aquavita-emf0.onrender.com) | [Código](https://github.com/yguioliveira/AquaVita) | [Notas](projects/aquavita.md)
 <br><sub>O primeiro acesso à demo pode levar cerca de um minuto.</sub>
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
+
 **Minha contribuição no C1NC0:** projeto desenvolvido em equipe durante a Residência Tecnológica em IA, no qual fui responsável pelo classificador Naive Bayes e participei da integração entre a interface e a API. Após a entrega, continuei evoluindo minha versão da aplicação, com melhorias na interface, segurança e testes automatizados.<br>
 [Abrir demo](https://c1nc0.vercel.app) | [Código](https://github.com/yguioliveira/c1nc0) | [Notas](projects/c1nc0.md)
 
 ### Outros projetos
 
 - [**Gestão de Demandas**](https://github.com/yguioliveira/PI-II-TIME-10): projeto desenvolvido em equipe durante o segundo semestre de Engenharia de Software na PUC-Campinas. Minha contribuição envolveu autenticação, gerenciamento de sessões, integração com Oracle, controle de permissões e identificação de demandas atrasadas.
+
 - [**MindfulDays**](https://github.com/yguioliveira/MindfulDays): aplicativo Android desenvolvido a partir do workshop de Angélica Oliveira no DevFest Campinas 2026. Minha contribuição envolveu a evolução da aplicação, implementação de funcionalidades complementares e validação por testes, com auxílio de agentes de programação.
+
 - [**Ladpy**](https://github.com/yguioliveira/Ladpy-Sistema-Votacao): sistema de votação desenvolvido em equipe durante o primeiro semestre de Engenharia de Software na PUC-Campinas. Minha contribuição envolveu o desenvolvimento dos menus, abertura e encerramento da votação, registros de auditoria e geração do boletim de urna.
 
 ## Tecnologias
