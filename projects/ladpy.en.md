@@ -8,4 +8,4 @@ A MySQL transaction records the ballot and updates the voter’s status together
 
 I worked on menu navigation, opening and closing the polls, audit logs and the results report.
 
-[Back to projects](../README.en.md#selected-projects)
+[Back to projects](../README.en.md#projects)

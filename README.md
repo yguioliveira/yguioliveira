@@ -2,7 +2,11 @@
 
 Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campinas e residente em Inteligência Artificial no Instituto Eldorado. Desenvolvo aplicações web, integrações e automações, com foco em backend e IA aplicada.
 
-[LinkedIn](https://www.linkedin.com/in/guioliveira-dev) | [guioliveira.dev@outlook.com](mailto:guioliveira.dev@outlook.com)
+<p>
+<a href="https://www.linkedin.com/in/guioliveira-dev" title="LinkedIn"><img src="assets/perfil/contato-linkedin.svg" width="40" height="40" align="absmiddle" alt="LinkedIn de Guilherme Oliveira"></a>&nbsp;&nbsp;
+<a href="mailto:guioliveira.dev@outlook.com" title="guioliveira.dev@outlook.com"><img src="assets/perfil/contato-email.svg" width="40" height="40" align="absmiddle" alt="Enviar e-mail para guioliveira.dev@outlook.com"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="README.en.md" hreflang="en"><sub>English version</sub></a>
+</p>
 
 ## Experiência
 
@@ -13,7 +17,7 @@ Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campin
 <br clear="left">
 </p>
 
-Desenvolvimento e manutenção de um **sistema de monitoramento de redes (NOC) em produção**, responsável por centralizar centenas de alertas diariamente, integrando automações, dashboards e relatórios.
+Desenvolvimento e manutenção de um sistema de monitoramento de redes (NOC) em produção, responsável por centralizar centenas de alertas diariamente, integrando automações, dashboards e relatórios.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
@@ -54,8 +58,18 @@ Formação prática em inteligência artificial, com desenvolvimento colaborativ
 
 <p align="center"><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-lang-dark.webp"><img src="assets/perfil/tech-lang-light.webp" width="415" align="top" alt="Linguagens: Python, TypeScript, JavaScript e C"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-back-dark.webp"><img src="assets/perfil/tech-back-light.webp" width="415" align="top" alt="Backend: Node.js, Express.js e FastAPI"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-front-dark.webp"><img src="assets/perfil/tech-front-light.webp" width="415" align="top" alt="Frontend: HTML5, CSS3, React e Next.js"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-ai-dark.webp"><img src="assets/perfil/tech-ai-light.webp" width="415" align="top" alt="Inteligência artificial: Gemini, LangChain e scikit-learn"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-data-dark.webp"><img src="assets/perfil/tech-data-light.webp" width="415" align="top" alt="Banco de dados: MySQL, Oracle, Supabase e SQLite"></picture></a><a href="#tecnologias"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/tech-auto-dark.webp"><img src="assets/perfil/tech-auto-light.webp" width="415" align="top" alt="Automação e versionamento: n8n, Git e GitHub Actions"></picture></a></p>
 
-## Formação e contato
+## Formação acadêmica
 
-Engenharia de Software, PUC-Campinas, desde 2026. Inglês básico.
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-formacao-dark.svg"><img src="assets/perfil/exp-formacao-light.svg" align="left" width="44" height="64" alt=""></picture>
+<strong>Engenharia de Software</strong><br>
+<sub>Pontifícia Universidade Católica de Campinas</sub><br>
+<sub>Bacharelado | 2026–2029 (conclusão prevista)</sub>
+<br clear="left">
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/guioliveira-dev) | [guioliveira.dev@outlook.com](mailto:guioliveira.dev@outlook.com)
+Formação voltada à engenharia e ao desenvolvimento de software, com fundamentos em algoritmos, estruturas de dados, bancos de dados, engenharia de requisitos e desenvolvimento de projetos colaborativos.
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
+
+**Inglês:** nível básico.

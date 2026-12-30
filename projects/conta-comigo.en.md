@@ -8,4 +8,4 @@ I implemented data extraction with Gemini and draft validation with Zod. A separ
 
 [Ingestion PR](https://github.com/ArthurSenna25/conta-comigo/pull/10) · [Chat PR](https://github.com/ArthurSenna25/conta-comigo/pull/26)
 
-[Back to projects](../README.en.md#selected-projects)
+[Back to projects](../README.en.md#projects)
