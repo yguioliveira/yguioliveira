@@ -7,24 +7,24 @@ Sou desenvolvedor de software, estudante de Engenharia de Software na PUC-Campin
 ## Experiência
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="52" alt=""></picture>
-<strong>Desenvolvedor freelancer</strong><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-noc-dark.svg"><img src="assets/perfil/exp-noc-light.svg" align="left" width="44" height="64" alt=""></picture>
+<strong>Desenvolvedor de Software&nbsp;· Freelance</strong><br>
 <sub>Empresa de tecnologia e cibersegurança | desde junho de 2026</sub>
 <br clear="left">
 </p>
 
-Desenvolvimento e manutenção de um **sistema de NOC (centro de operações de rede) em produção**, que centraliza centenas de alertas por dia e reúne integrações, automações, painéis e relatórios. O código é privado.
+Desenvolvimento e manutenção de um **sistema de monitoramento de redes (NOC) em produção**, responsável por centralizar centenas de alertas diariamente, integrando automações, dashboards e relatórios.
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-linha-dark.svg"><img src="assets/perfil/exp-linha-light.svg" width="100%" height="2" alt=""></picture></p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-residencia-dark.svg"><img src="assets/perfil/exp-residencia-light.svg" align="left" width="44" height="52" alt=""></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/perfil/exp-residencia-dark.svg"><img src="assets/perfil/exp-residencia-light.svg" align="left" width="44" height="64" alt=""></picture>
 <strong>Residência Tecnológica em IA</strong><br>
 <sub>Instituto Eldorado e PUC-Campinas | desde agosto de 2026</sub>
 <br clear="left">
 </p>
 
-Programa de formação em inteligência artificial, machine learning e análise de dados, com desafios práticos em equipe.
+Formação prática em inteligência artificial, com desenvolvimento colaborativo de soluções baseadas em machine learning, agentes inteligentes e recuperação de conhecimento (RAG), aplicadas a desafios reais.
 
 ## Projetos
 
